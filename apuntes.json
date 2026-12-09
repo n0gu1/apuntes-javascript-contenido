@@ -22,5 +22,35 @@
         "result": "false"
       }
     ]
+  },
+  {
+    "title": "concat()",
+    "description": "El método concat() une el contenido de dos cadenas.",
+    "examples": [
+      {
+        "code": "const producto = \"Monitor de 20 Pulgadas\";\nconst precio = \" 30 USD\";\n\nconsole.log(producto.concat(precio));",
+        "result": "Monitor de 20 Pulgadas 30 USD"
+      }
+    ]
+  },
+  {
+    "title": "Concatenación con +",
+    "description": "El operador + también permite unir cadenas de texto.",
+    "examples": [
+      {
+        "code": "const producto = \"Monitor de 20 Pulgadas\";\nconst precio = \" 30 USD\";\n\nconsole.log(producto + precio);",
+        "result": "Monitor de 20 Pulgadas 30 USD"
+      }
+    ]
+  },
+  {
+    "title": "Template strings",
+    "description": "Las plantillas de texto usan comillas invertidas y permiten insertar valores con ${...}. En este ejemplo, precio empieza con un espacio, por lo que aparecen dos espacios antes de 30.",
+    "examples": [
+      {
+        "code": "const producto = \"Monitor de 20 Pulgadas\";\nconst precio = \" 30 USD\";\n\nconsole.log(`El Producto ${producto} tiene un precio de ${precio}`);",
+        "result": "El Producto Monitor de 20 Pulgadas tiene un precio de  30 USD"
+      }
+    ]
   }
 ]
