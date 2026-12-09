@@ -52,5 +52,45 @@
         "result": "El Producto Monitor de 20 Pulgadas tiene un precio de  30 USD"
       }
     ]
+  },
+  {
+    "title": "trimStart()",
+    "description": "Elimina los espacios del inicio de la cadena. Los 11 espacios del final permanecen en el resultado, aunque no sean visibles.",
+    "examples": [
+      {
+        "code": "const producto = \"       Monitor de 20 Pulgadas           \";\n\nconsole.log(producto.trimStart());",
+        "result": "Monitor de 20 Pulgadas           "
+      }
+    ]
+  },
+  {
+    "title": "trimEnd()",
+    "description": "Elimina los espacios del final de la cadena. Los 7 espacios del inicio permanecen en el resultado.",
+    "examples": [
+      {
+        "code": "const producto = \"       Monitor de 20 Pulgadas           \";\n\nconsole.log(producto.trimEnd());",
+        "result": "       Monitor de 20 Pulgadas"
+      }
+    ]
+  },
+  {
+    "title": "trimEnd().trimStart()",
+    "description": "Encadena trimEnd() y trimStart() para eliminar los espacios de ambos extremos.",
+    "examples": [
+      {
+        "code": "const producto = \"       Monitor de 20 Pulgadas           \";\n\nconsole.log(producto.trimEnd().trimStart());",
+        "result": "Monitor de 20 Pulgadas"
+      }
+    ]
+  },
+  {
+    "title": "trim()",
+    "description": "Elimina los espacios del inicio y del final de la cadena en una sola llamada.",
+    "examples": [
+      {
+        "code": "const producto = \"       Monitor de 20 Pulgadas           \";\n\nconsole.log(producto.trim());",
+        "result": "Monitor de 20 Pulgadas"
+      }
+    ]
   }
 ]
