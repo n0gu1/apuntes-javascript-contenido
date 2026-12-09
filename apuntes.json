@@ -1,0 +1,26 @@
+[
+  {
+    "title": "length",
+    "description": "La propiedad length devuelve la cantidad de caracteres de una cadena, incluidos los espacios.",
+    "examples": [
+      {
+        "code": "const producto = \"Monitor de 20\";\n\nconsole.log(producto.length);",
+        "result": "13"
+      }
+    ]
+  },
+  {
+    "title": "includes()",
+    "description": "El método includes() comprueba si una cadena contiene el texto indicado y devuelve true o false.",
+    "examples": [
+      {
+        "code": "const producto = \"Monitor de 20\";\n\nconsole.log(producto.includes(\"Monitor\"));",
+        "result": "true"
+      },
+      {
+        "code": "const producto = \"Monitor de 20\";\n\nconsole.log(producto.includes(\"Celular\"));",
+        "result": "false"
+      }
+    ]
+  }
+]
